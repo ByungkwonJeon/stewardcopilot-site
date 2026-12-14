@@ -3,11 +3,11 @@
 Steward Copilot LLC 회사 홈페이지. 빌드 과정 없는 정적 사이트.
 
 목적: Apple Developer 조직 계정 전환(STEWARD COPILOT LLC, D-U-N-S 확인) 등
-외부 심사자가 bk.jeon@stewardcopilot.com 도메인을 방문했을 때 법인과 6개
+외부 심사자가 bk.jeon@stewardcopilot.com 도메인을 방문했을 때 법인과 7개
 프로덕트(TeeSentry·SayMorrow·My Personality Hub·CogniPlan·WonderKids·Silver
-Connect)를 확인할 수 있게 하는 것. 내용은 전부 사실만 담는다 — 가짜 고객사·지표·팀 금지.
+Connect·Snugvine)를 확인할 수 있게 하는 것. 내용은 전부 사실만 담는다 — 가짜 고객사·지표·팀 금지.
 
-구성: `index.html`(회사 소개 + 프로덕트 카드 6개) · `privacy.html` · `terms.html`
+구성: `index.html`(회사 소개 + 프로덕트 카드 7개) · `privacy.html` · `terms.html`
 · `assets/site.css`(세 페이지 공용) · `assets/icons/`(앱 아이콘 — App Store 3종은
 아트워크, TeeSentry는 teesniper 레포 `web/icons`, WonderKids는 사이트 `icon.svg`,
 Silver Connect는 임시 모노그램).
@@ -23,7 +23,7 @@ Silver Connect는 임시 모노그램).
      `185.199.110.153`, `185.199.111.153`
    - `www` → CNAME `byungkwonjeon.github.io`
 4. 전파 후(수 분~수 시간) https://stewardcopilot.com 확인:
-   라이트/다크 모드, 폰 화면 폭, `mailto:` 링크, 제품 링크 6개.
+   라이트/다크 모드, 폰 화면 폭, `mailto:` 링크, 제품 링크 7개.
 
 이후 수정은 main에 push하면 `.github/workflows`의 Pages 워크플로가 자동 배포한다.
 
